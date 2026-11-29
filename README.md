@@ -1,6 +1,6 @@
 ## Hi, I'm Michael Butoi
 
-Independent software developer and IT consultant based in Humansdorp, Eastern Cape, South Africa (on-site nearby, remote anywhere). I build software and systems that fit the way a business works: custom applications, integrations, automation, data and reporting, with AI where it adds value.
+Independent software developer and IT consultant based in Humansdorp, Eastern Cape, South Africa (happy to travel for on-site work, remote anywhere). I build software and systems that fit the way a business works: custom applications, integrations, automation, data and reporting, with AI where it adds value.
 
 - **BIT Honours, Information Systems**, University of Pretoria (2026): 73% average, distinctions in HCI (83%) and Systems Development (75%)
 - **BIT, Information Systems, with distinction**: 81% final-year average
