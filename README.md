@@ -1,4 +1,4 @@
-## Hi, I'm Michael Butoi
+## Hi, I'm Michael Gildenhuys Butoi
 
 Independent software developer and IT consultant based in Humansdorp, Eastern Cape, South Africa (happy to travel for on-site work, remote anywhere). I build software and systems that fit the way a business works: custom applications, integrations, automation, data and reporting, with AI where it adds value.
 
@@ -27,4 +27,4 @@ C#, .NET Web API, TypeScript, Angular, SQL Server, Azure, Excel. AI: Claude, Cha
 
 Most client and team work lives in private repositories.
 
-**Portfolio:** [michaelbutoi.github.io](https://michaelbutoi.github.io) · **LinkedIn:** [Michael Butoi](https://www.linkedin.com/in/michaelbutoi) · **Email:** michaelbutoi2004@gmail.com
+**Portfolio:** [michaelbutoi.github.io](https://michaelbutoi.github.io) · **LinkedIn:** [Michael Gildenhuys Butoi](https://www.linkedin.com/in/michaelbutoi) · **Email:** michaelbutoi2004@gmail.com
