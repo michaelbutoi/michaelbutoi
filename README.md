@@ -17,4 +17,4 @@ Small, tested tools built around problems I saw on a dairy farm: [Paddock Watch]
 ### Skills
 C#, .NET Web API, TypeScript, Angular, SQL Server, Azure, Excel. AI: Claude, ChatGPT/OpenAI (Codex), Google Gemini, GitHub Copilot, local models (Ollama), including connectors, agents and scheduled automation.
 
-**LinkedIn:** [Michael Gildenhuys Butoi](https://www.linkedin.com/in/michaelbutoi) · **Email:** michaelbutoi2004@gmail.com
+**Website:** [michaelbutoi.github.io](https://michaelbutoi.github.io/) · **LinkedIn:** [Michael Gildenhuys Butoi](https://www.linkedin.com/in/michaelbutoi) · **Email:** michaelbutoi2004@gmail.com
